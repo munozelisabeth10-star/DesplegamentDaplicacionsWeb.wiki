@@ -1,4 +1,4 @@
-- [💫 Inici 💫](Home)
+- [💫 INICI 💫](Home)
 
 - [🌟RA1](🌟RA1)
 - [🌟RA2](🌟RA2)
