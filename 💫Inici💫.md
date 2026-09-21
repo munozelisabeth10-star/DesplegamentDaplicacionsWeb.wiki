@@ -1,7 +1,8 @@
 Welcome to the DesplegamentDaplicacionsWeb wiki!
-#💫Inici💫
+
+# 💫 Inici 💫
 
 ## Documentació
 
-- [🌟RA6 ‐ Github](./🌟RA6 ‐ Github)
-- [🌟RA6 ‐](./🌟RA5 ‐)
+- [🌟 RA6 - Github](🌟RA6%20-%20Github)
+- [🌟 RA5](🌟RA5)
