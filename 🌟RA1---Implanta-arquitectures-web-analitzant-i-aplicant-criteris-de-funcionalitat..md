@@ -1,15 +1,13 @@
-# Ubuntu Server + Docker + Nginx
-
-## 1. Descàrregues
+## 1. Descàrrega:
 
 * Proxmox VE 9.2 ISO
 * VMware Workstation Pro 25H
 * Ubuntu Server 26.04
 * Docker
 
-## 2. Desplegar Ubuntu Server
+## 2. Desplega Ubuntu Server:
 
-Crear una màquina virtual a **VMware Workstation**, instal·lar Ubuntu Server i activar **OpenSSH Server**.
+Crea una màquina virtual a **VMware Workstation**, instal·la Ubuntu Server i activa **OpenSSH Server**.
 
 Comprovar la IP:
 
@@ -17,7 +15,7 @@ Comprovar la IP:
 ip a
 ```
 
-Connectar-se per SSH:
+Per a connectar-se amb SSH:
 
 ```bash
 ssh nom_usuari@IP_DE_LA_MAQUINA
@@ -25,14 +23,14 @@ ssh nom_usuari@IP_DE_LA_MAQUINA
 
 ## 3. Instal·lar Docker
 
-Actualitzar els paquets i instal·lar Docker:
+Actualitza els paquets i instal·la Docker:
 
 ```bash
 sudo apt update
 sudo apt install docker.io docker-compose-v2 -y
 ```
 
-Comprovar la instal·lació:
+Comprova la instal·lació:
 
 ```bash
 docker --version
@@ -47,14 +45,14 @@ sudo systemctl enable --now docker
 
 ## 4. Configurar Nginx
 
-Crear els directoris:
+Crea els directoris:
 
 ```bash
 sudo mkdir -p /opt/nginx-server/html
 cd /opt/nginx-server
 ```
 
-Donar permisos:
+Dona permisos:
 
 ```bash
 sudo chown -R $(whoami):$(whoami) html
@@ -66,7 +64,7 @@ Crear el fitxer `docker-compose.yml`:
 sudo nano docker-compose.yml
 ```
 
-Contingut:
+Contingut docker-compose.yml :
 
 ```yaml
 services:
@@ -81,13 +79,14 @@ services:
       - ./html:/usr/share/nginx/html
 ```
 
-Crear una pàgina de prova:
+Creem una pàgina de prova:
 
 ```bash
-echo '<h1>Servidor Nginx funcionant!</h1>' > html/index.html
+echo '<h1>Servidor Nginx funcionant! jejjejej es veu q no es diligencia nomes el q necesito
+</h1>' > html/index.html
 ```
 
-Validar i iniciar Nginx:
+Valida i inicia Nginx:
 
 ```bash
 sudo docker compose config
