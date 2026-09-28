@@ -82,8 +82,7 @@ services:
 Creem una pàgina de prova:
 
 ```bash
-echo '<h1>Servidor Nginx funcionant! jejjejej es veu q no es diligencia nomes el q necesito
-</h1>' > html/index.html
+echo '<h1>Servidor Nginx funcionant!</h1>' > html/index.html
 ```
 
 Valida i inicia Nginx:
