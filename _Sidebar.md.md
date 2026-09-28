@@ -1,6 +1,6 @@
 - [💫 INICI 💫](Home)
 
-- [🌟RA1](🌟RA1)
+- [🌟RA1 - Implanta arquitectures web analitzant i aplicant criteris de funcionalitat.](🌟RA1%20-%20Implanta%20arquitectures%20web%20analitzant%20i%20aplicant%20criteris%20de%20funcionalitat.)
 - [🌟RA2](🌟RA2)
 - [🌟RA3](🌟RA3)
 - [🌟RA4](🌟RA4)
