@@ -52,7 +52,7 @@ sudo mkdir -p /opt/nginx-server/html
 cd /opt/nginx-server
 ```
 
-Dona permisos d'edició per a poder alterar el contingut:
+Dona permisos d'edició per a poder alterar el contingut de la carpeta:
 
 ```bash
 sudo chown -R $(whoami):$(whoami) html
