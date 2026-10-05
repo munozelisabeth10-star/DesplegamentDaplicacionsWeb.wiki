@@ -56,6 +56,7 @@ Dona permisos d'edició per a poder alterar el contingut de la carpeta:
 
 ```bash
 sudo chown -R $(whoami):$(whoami) html
+//$(whoami) es equivalent al nom d'usuari, d'aquesta manera es detecta automaticament
 ```
 
 Crear el fitxer `docker-compose.yml`:
