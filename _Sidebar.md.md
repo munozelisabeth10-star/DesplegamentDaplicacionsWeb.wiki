@@ -1,6 +1,9 @@
 - [💫 INICI 💫](Home)
 
 - [🌟RA1 - Implanta arquitectures web analitzant i aplicant criteris de funcionalitat.](🌟RA1%20-%20Implanta%20arquitectures%20web%20analitzant%20i%20aplicant%20criteris%20de%20funcionalitat.)
+   - [✨ Pt3 - Instal·lar de l'entorn pel servidor Web](✨%Pt3%-%Instal·lar%de%l'entorn%pel%servidor%Web)
+   - [✨ Pt4 - Instal·lar servidor web Nginx](✨ Pt4 - Instal·lar servidor web Nginx)
+   - [[✨ Pt5 - Instal·lar Portainer]]
 - [🌟RA2](🌟RA2)
 - [🌟RA3](🌟RA3)
 - [🌟RA4](🌟RA4)
