@@ -4,17 +4,19 @@
 
 ```bash
 sudo mkdir -p /opt/portainer
-
+```
 
 ## 2. Entrar al directori
 
 ```bash
 cd /opt/portainer
+```
 
 ## 3. Crear el fitxer docker-compose.yml
 
 ```bash
 sudo nano docker-compose.yml
+```
 
 Afegir aixo:
 
@@ -34,6 +36,7 @@ services:
 
 volumes:
   portainer_data:
+```
 
 Desem amb Ctrl + O, premem Enter i sortim amb Ctrl + X.
 
@@ -41,21 +44,20 @@ Desem amb Ctrl + O, premem Enter i sortim amb Ctrl + X.
 
 ```bash
 sudo docker compose up -d
+```
 
 ## 5.Comprovem que funciona
 
 ```bash
 sudo docker ps
+```
 
 ## 6.Accedim al port
 
 ```bash
 HTTPS: https://localhost:9443
 HTTP: http://localhost:9000
+```
 
 Si no esta desplegat en el nostre ordenador, en el lloc de localhost ficarem la ip de la maquina en el que esta desplegat
-
-
-
-HTTP: [http://localhost:9000](http://localhost:9000/?utm_source=chatgpt.com)
 
