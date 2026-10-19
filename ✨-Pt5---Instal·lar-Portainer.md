@@ -18,7 +18,7 @@ cd /opt/portainer
 sudo nano docker-compose.yml
 ```
 
-Afegir aixo:(cntrl+c i click dret)
+Afegir aixo:(cntrl+c i click dret per ha copiar)
 
 ```bash
 services:
