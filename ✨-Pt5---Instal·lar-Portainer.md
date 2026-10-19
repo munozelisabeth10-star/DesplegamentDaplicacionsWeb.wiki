@@ -59,5 +59,5 @@ HTTPS: https://localhost:9443
 HTTP: http://localhost:9000
 ```
 
-Si no esta desplegat en el nostre ordenador, en el lloc de localhost ficarem la ip de la maquina en el que esta desplegat
+Si no esta desplegat en el nostre ordenador, en el lloc de localhost ficarem la ip de la maquina en el que esta desplegat.
 
