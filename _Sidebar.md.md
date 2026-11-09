@@ -4,6 +4,8 @@
    - [[✨ Pt3 - Instal·lar de l'entorn pel servidor Web]]
    - [[✨ Pt4 - Instal·lar servidor web Nginx]]
    - [[✨ Pt5 - Instal·lar Portainer]]
+   - [[✨ Pt6 - Instal·lar MySQL + phpMyAdmin + Crear xarxa]]
+
 - [🌟RA2](🌟RA2)
 - [🌟RA3](🌟RA3)
 - [🌟RA4](🌟RA4)
